@@ -1,0 +1,19 @@
+{
+  "name": "daily-news-app",
+  "version": "1.0.0",
+  "description": "Daily personalized news digest",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Build complete'",
+    "test": "echo 'No tests yet'"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^7.7.0",
+    "@supabase/supabase-js": "^2.38.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
